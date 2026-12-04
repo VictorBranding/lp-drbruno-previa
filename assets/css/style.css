@@ -148,7 +148,11 @@ p, li, blockquote { text-wrap: pretty; }
 .contato .botao { margin-top: 26px; min-width: 0; padding: 15px 28px; }
 
 .rodape { color: #fff; text-align: center; background: #120c16 url("../img/rodape.webp") center / cover no-repeat; padding: 90px 20px 36px; border-bottom: 6px solid var(--roxo); }
-.rodape__logo { width: 160px; margin: 0 auto; }
+.rodape__marcas { display: flex; justify-content: center; align-items: center; gap: 22px; }
+.rodape__logo { width: 160px; }
+.rodape__define { display: block; padding-left: 22px; border-left: 1px solid rgba(255,255,255,.3); opacity: .75; transition: opacity .2s; }
+.rodape__define:hover { opacity: 1; }
+.rodape__define img { width: 44px; }
 .rodape__redes { display: flex; justify-content: center; gap: 8px; margin-top: 34px; }
 .rodape__redes a { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #fff; border-radius: 50%; color: #fff; }
 .rodape__redes svg { width: 18px; height: 18px; }
